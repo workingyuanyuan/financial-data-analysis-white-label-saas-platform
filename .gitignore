@@ -1,0 +1,12 @@
+.next
+node_modules
+.pnpm-store
+.agents
+.codex
+.env
+.env*.local
+dist
+coverage
+*.tsbuildinfo
+prisma/dev.db
+next-dev*.log
